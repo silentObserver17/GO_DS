@@ -3,6 +3,8 @@ package main
 import (
 	"DSPractice/ArraysRev"
 	binarysearch "DSPractice/BinarySearch"
+	binarytrees "DSPractice/BinaryTrees"
+	greedy "DSPractice/Greedy"
 	hashing "DSPractice/Hashing"
 	linkedlist "DSPractice/LinkedList"
 	"DSPractice/Recursion"
@@ -158,4 +160,14 @@ func main() {
 	linkedlist.LogicLinkedListMain()
 	fmt.Println("================ LINKED LIST HARD ==========================")
 	linkedlist.HardLLMain()
+	
+	fmt.Println("================ EASY GREEDY ==========================")
+	fmt.Printf("Assign Cookies Greedy: %d\n",greedy.AssignCookiesBrute([]int{1,2}, []int{1,2,3}))
+	fmt.Printf("Assign Cookies Optimal: %d\n",greedy.AssignCookiesOptimal([]int{4, 5, 1}, []int{6, 4, 2}))
+
+	fmt.Println("================ BINARY TREES ==========================")
+	binarytrees.TraversalMain()
+	binarytrees.MediumBTMain()
+	binarytrees.HardBTMain()
+
 }
