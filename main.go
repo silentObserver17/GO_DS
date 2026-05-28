@@ -3,9 +3,11 @@ package main
 import (
 	"DSPractice/ArraysRev"
 	binarysearch "DSPractice/BinarySearch"
+	binarysearchtrees "DSPractice/BinarySearchTrees"
 	binarytrees "DSPractice/BinaryTrees"
 	greedy "DSPractice/Greedy"
 	hashing "DSPractice/Hashing"
+	heaps "DSPractice/Heaps"
 	linkedlist "DSPractice/LinkedList"
 	"DSPractice/Recursion"
 	"DSPractice/sorting"
@@ -170,4 +172,10 @@ func main() {
 	binarytrees.MediumBTMain()
 	binarytrees.HardBTMain()
 
+	fmt.Println("================ BINARY SEARCH TREES ==========================")
+	binarysearchtrees.BinarySearchTreesConecptMain()
+	binarysearchtrees.BSTPracticeMain()
+
+	fmt.Println("================ BASIC HEAPS ==========================")
+	heaps.BasicsHeapMain()
 }
